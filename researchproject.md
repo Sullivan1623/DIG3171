@@ -1,44 +1,39 @@
----
-layout: default
-title: Research Project
----
 
-# My Final Research Project
+  <header>
+    <h1>Cultural Trauma, Policy Shifts, and Collective Memory After 9/11</h1>
+    <p class="subtitle">Final Research Project</p>
+  </header>
 
-This is a big project, and you definitely want a place to show it off! Here's a suggested layout for that (but feel free to display your work however you prefer).
-You can link to your project here, or embed it.
-If it is easier to embed your project in an HTML file, just change the .md on this one to .html, and write in HTML! (Be sure to update the links to this page to reflect the new name though!)
+  <main>
+    <section aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box">
+        <p>The terrorist attacks of September 11, 2001, fundamentally reshaped American society, transforming an immediate national tragedy into an enduring cultural trauma that persists across generations. Beyond the devastating loss of life in New York City, Washington, D.C., and Pennsylvania, the attacks triggered widespread psychological distress, heightened threat perception, and lasting shifts in domestic and foreign policy. Graphic, continuous television and media coverage amplified collective anxiety and public fear, directly influencing political behavior, national security debates, and social attitudes toward minority communities across the nation. Simultaneously, American literature, film, and public discourse evolved from initial expressions of shock and nationalism toward deeper critical examinations of ideological framing, civil liberties, and long-term emotional recovery. Drawing on interdisciplinary scholarship in psychology, political science, and cultural studies, this research project explores how the aftermath of 9/11 continues to shape collective memory, media narratives, and American identity in the twenty-first century.</p>
+      </div>
+      <section aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Research Analysis</h2>
+      <div class="abstract-box">
+    </section>
+     <p>In the immediate aftermath of September 11, 2001, the psychological toll of the attacks extended far beyond those directly injured or bereaved, creating a measurable public health crisis across New York City and the broader nation. Epidemiological research conducted five to eight weeks after the attacks among 1,008 adults living in Manhattan south of 110th Street revealed that 7.5% of residents met clinical criteria for current post-traumatic stress disorder (PTSD) and 9.7% experienced current depression (Galea et al., 2002). Proximity to the World Trade Center dramatically intensified these symptoms, with current PTSD prevalence reaching 20.0% among individuals residing south of Canal Street (Galea et al., 2002). Furthermore, Galea et al. (2002) demonstrated that direct exposure to the events strongly predicted acute PTSD, whereas personal and economic losses—such as the death of a friend or relative, job loss, or low social support—served as primary predictors of depression, underscoring how sudden mass violence disrupts both individual mental health and community stability.</p>
+  <p>Alongside clinical trauma, the attacks provoked sharply contrasting social-psychological responses among the American public, simultaneously fostering civic solidarity and fueling intergroup hostility. Drawing on terror management theory and value protection frameworks, Morgan et al. (2011) observed that existential threat motivated many citizens to engage in prosocial behaviors, including donating blood, contributing millions of dollars to charitable relief efforts, displaying national flags, and strengthening interpersonal bonds. At the same time, however, threat to national identity and core values triggered defensive exclusion, manifesting in heightened political intolerance, prejudice, discrimination, and hate crimes directed against Arab Americans, Muslims, and other minority communities symbolically associated with the attackers (Morgan et al., 2011). This duality illustrates how collective existential fear can reinforce social cohesion among in-group members while eroding civil tolerance toward perceived outsiders.</p>
+    <p>These divergent emotional and psychological reactions directly reshaped American political behavior, public opinion, and domestic and foreign security policy in the years following 2001. Reviewing empirical political psychology research, Huddy and Feldman (2011) found that distinct emotional states produced markedly different policy preferences: feelings of anger toward terrorists and perceptions of ongoing national threat strongly increased presidential approval for George W. Bush and public support for aggressive military intervention in Afghanistan and Iraq. Conversely, individuals who experienced heightened personal anxiety after the attacks were less inclined to endorse overseas military action, though widespread feelings of insecurity and future threat perception generated broad backing for expansive domestic surveillance and security legislation such as the USA PATRIOT Act (Huddy &amp; Feldman, 2011). Through these mechanisms, subjective threat perception translated acute public fear into long-term institutional transformations and contested debates over civil liberties.</p>
+      <p>Over time, continuous media coverage, political rhetoric, and public commemoration transformed the immediate historical shock of September 11 into an entrenched cultural trauma embedded within American collective identity. Applying sociologist Neil J. Smelser's theoretical model of cultural trauma, Jabarouti and Mani (2014) explain that a catastrophic event becomes a cultural trauma when social agents and mass media repeatedly frame it as an indelible rupture in a group's shared consciousness and sense of security. Graphic, round-the-clock television broadcasts and recurring commemorative narratives ensured that even citizens far removed from the physical attack sites internalized the vulnerability and grief of the event (Jabarouti &amp; Mani, 2014). Consequently, post-9/11 collective coping mechanisms institutionalized a lasting vocabulary of crisis and vigilance that continued to influence public memory across subsequent generations.</p>
+   <p>As temporal distance from 2001 grew, American literature, film, and television gradually moved away from initial expressions of shock and uncritical nationalism toward more complex critiques of ideology, trauma, and historical memory. Early post-9/11 cultural productions frequently relied on exceptionalist frameworks or focused on domestic grief to process psychic dread, yet later works began interrogating the political and social consequences of the War on Terror (Petrovic, 2015). As Petrovic (2015) demonstrates, contemporary novels, films, and television series increasingly examine how post-9/11 allegories complicate racial and ethnic identity, normalize state surveillance, and challenge traditional assumptions about American liberalism and security. Taken together, interdisciplinary evidence across psychology, political science, and cultural studies confirms that September 11 remains an active, evolving touchstone that continues to shape American institutions, media narratives, and national self-understanding.</p>
+    </section>
 
-# Abstract
+<section aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Works Cited</h2>
+      <div class="abstract-box">
 
-The terrorist attacks of September 11, 2001, fundamentally reshaped American society, transforming an immediate national tragedy into an enduring cultural trauma that persists across generations. Beyond the devastating loss of life in New York City, Washington, D.C., and Pennsylvania, the attacks triggered widespread psychological distress, heightened threat perception, and lasting shifts in domestic and foreign policy. Graphic, continuous television and media coverage amplified collective anxiety and public fear, directly influencing political behavior, national security debates, and social attitudes toward minority communities across the nation. Simultaneously, American literature, film, and public discourse evolved from initial expressions of shock and nationalism toward deeper critical examinations of ideological framing, civil liberties, and long-term emotional recovery. Drawing on interdisciplinary scholarship in psychology, political science, and cultural studies, this research project explores how the aftermath of 9/11 continues to shape collective memory, media narratives, and American identity in the twenty-first century.
+Galea, S., Ahern, J., Resnick, H., Kilpatrick, D., Bucuvalas, M., Gold, J., &amp; Vlahov, D. (2002). Psychological sequelae of the September 11 terrorist attacks in New York City. <em>New England Journal of Medicine</em>, <em>346</em>(13), 982–987.</p>
 
-# Works Cited
+  Huddy, L., &amp; Feldman, S. (2011). Americans respond politically to 9/11: Understanding the impact of the terrorist attacks and their aftermath. <em>American Psychologist</em>, <em>66</em>(6), 455–467.</p>
 
-<style>
-.works-cited {
-  margin-left: 2em;
-  text-indent: -2em;
-  line-height: 1.5;
-}
-</style>
+Jabarouti, R., &amp; Mani, M. (2014). From a post-traumatic culture toward the cultural trauma of post-9/11. <em>Advances in Language and Literary Studies</em>, <em>5</em>(1), 157–163.</p>
 
-<p class="works-cited">
-Galea, Sandro, et al. "Psychological Sequelae of the September 11 Terrorist Attacks in New York City." <em>New England Journal of Medicine</em>, vol. 346, no. 13, 2002, pp. 982–87.
-</p>
+  Morgan, G. S., Wisneski, D. C., &amp; Skitka, L. J. (2011). The expulsion from Disneyland: The social psychological impact of 9/11. <em>American Psychologist</em>, <em>66</em>(6), 447–454.</p>
 
-<p class="works-cited">
-Huddy, Leonie, and Stanley Feldman. "Americans Respond Politically to 9/11: Understanding the Impact of the Terrorist Attacks and Their Aftermath." <em>American Psychologist</em>, vol. 66, no. 6, 2011, pp. 455–67.
-</p>
+  Petrovic, P. (Ed.). (2015). <em>Representing 9/11: Trauma, ideology, and nationalism in literature, film, and television</em>. Rowman &amp; Littlefield.</p>
+    </section>
+  </main>
 
-<p class="works-cited">
-Jabarouti, Roya, and Manimangai Mani. "From a Post-Traumatic Culture toward the Cultural Trauma of Post-9/11." <em>Advances in Language and Literary Studies</em>, vol. 5, no. 1, 2014, pp. 157–63.
-</p>
-
-<p class="works-cited">
-Morgan, G. Scott, Daniel C. Wisneski, and Linda J. Skitka. "The Expulsion from Disneyland: The Social Psychological Impact of 9/11." <em>American Psychologist</em>, vol. 66, no. 6, 2011, pp. 447–54.
-</p>
-
-<p class="works-cited">
-Petrovic, Paul, editor. <em>Representing 9/11: Trauma, Ideology, and Nationalism in Literature, Film, and Television</em>. Rowman &amp; Littlefield, 2015.
-</p>
